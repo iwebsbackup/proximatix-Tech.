@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.proximatix.com/sitemap.xml
