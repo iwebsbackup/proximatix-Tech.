@@ -2981,6 +2981,91 @@ if ($blogDirectorySchemaJson) {
                     Read Complete Guide →
                 </a>
             </article>
+
+            <!-- ARTICLE 158 -->
+            <article class="service-card">
+                <span class="eyebrow">VENDOR ONBOARDING &amp; KYC COMPLIANCE</span>
+
+                <h3>Vendor Onboarding &amp; KYC Compliance Checklist: Faster Supplier Approvals</h3>
+
+                <p>
+                    Learn a practical vendor onboarding and KYC compliance
+                    checklist for faster supplier approvals covering document
+                    checks, bank verification, expiry alerts and audit reports.
+                </p>
+
+                <a href="/blog/vendor-onboarding-kyc-compliance-checklist">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 159 -->
+            <article class="service-card">
+                <span class="eyebrow">PR &amp; PO APPROVAL WORKFLOWS</span>
+
+                <h3>Purchase Requisition &amp; PO Approval Workflow Guide: Faster Procurement</h3>
+
+                <p>
+                    Learn how to build a purchase requisition and PO approval
+                    workflow for faster procurement covering indent logs,
+                    budget checks, quote comparisons, sign-offs and reports.
+                </p>
+
+                <a href="/blog/purchase-requisition-po-approval-workflow-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 160 -->
+            <article class="service-card">
+                <span class="eyebrow">FLEET MAINTENANCE &amp; FUEL TRACKING</span>
+
+                <h3>Fleet Maintenance &amp; Fuel Expense Tracking Guide: Cut Cost Per Km</h3>
+
+                <p>
+                    Learn a practical fleet maintenance and fuel expense
+                    tracking guide covering odometer logs, fuel efficiency
+                    alerts, service schedules, breakdowns and cost reports.
+                </p>
+
+                <a href="/blog/fleet-maintenance-fuel-expense-tracking-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 161 -->
+            <article class="service-card">
+                <span class="eyebrow">SHIFT ROSTERS, ATTENDANCE &amp; OVERTIME</span>
+
+                <h3>Shift Roster, Attendance &amp; Overtime Management Guide: Zero Payroll Errors</h3>
+
+                <p>
+                    Learn a practical shift roster, attendance and overtime
+                    management guide covering rotating shifts, late flags, swap
+                    logs, overtime approvals and payroll-ready reports.
+                </p>
+
+                <a href="/blog/shift-roster-attendance-overtime-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 162 -->
+            <article class="service-card">
+                <span class="eyebrow">DOCUMENT CONTROL &amp; VERSIONING</span>
+
+                <h3>Document Management &amp; Version Control Checklist: Audit-Ready SOPs</h3>
+
+                <p>
+                    Learn a practical document management and version control
+                    checklist for audit-ready SOPs covering revision numbering,
+                    approvals, permissions, retention and logs.
+                </p>
+
+                <a href="/blog/document-management-version-control-checklist">
+                    Read Complete Guide →
+                </a>
+            </article>
         </div>
 
     </div>

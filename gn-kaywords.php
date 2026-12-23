@@ -2291,6 +2291,76 @@ $servicePages = [
             "Audit Trail Reports"
         ]
     ],
+    // 153. Asset Depreciation & Fixed Register Software
+    [
+        "title" => "Asset Depreciation & Fixed Register Software",
+        "slug" => "/asset-depreciation-fixed-register-software",
+        "keyword" => "asset-depreciation-fixed-register-software",
+        "category" => "FIXED ASSETS & DEPRECIATION",
+        "desc" => "Track asset capitalization, WDV and SLM depreciation schedules, inter-branch transfers, disposals and physical tag audits in one custom finance platform.",
+        "features" => [
+            "WDV & SLM Schedules",
+            "Asset Tag Audits",
+            "Transfer & Disposal Logs",
+            "Statutory Reports"
+        ]
+    ],
+    // 154. Petty Cash & Imprest Expense Management Software
+    [
+        "title" => "Petty Cash & Imprest Expense Management Software",
+        "slug" => "/petty-cash-imprest-expense-software",
+        "keyword" => "petty-cash-imprest-expense-software",
+        "category" => "PETTY CASH & IMPREST",
+        "desc" => "Track branch cash floats, digital vouchers, receipt proofs, imprest replenishment approvals and audit reconciliations in one custom finance platform.",
+        "features" => [
+            "Imprest Float Ledgers",
+            "Digital Vouchers",
+            "Replenishment Sign-Offs",
+            "Audit Reconciliations"
+        ]
+    ],
+    // 155. RFQ & Supplier Quotation Comparison Software
+    [
+        "title" => "RFQ & Supplier Quotation Comparison Software",
+        "slug" => "/rfq-supplier-quotation-comparison-software",
+        "keyword" => "rfq-supplier-quotation-comparison-software",
+        "category" => "RFQ & QUOTE EVALUATION",
+        "desc" => "Standardize requests for quotation, compare landed supplier bids side by side, document award approvals and convert winning quotes into purchase orders.",
+        "features" => [
+            "RFQ & BOQ Dispatch",
+            "Landed Bid Matrix",
+            "Split & Non-L1 Approvals",
+            "PO Conversion Logs"
+        ]
+    ],
+    // 156. SLA Breach & Escalation Tracking Software
+    [
+        "title" => "SLA Breach & Escalation Tracking Software",
+        "slug" => "/sla-breach-escalation-tracking-software",
+        "keyword" => "sla-breach-escalation-tracking-software",
+        "category" => "SLA & ESCALATIONS",
+        "desc" => "Monitor response and resolution timers, trigger early risk warnings, route multi-tier escalations and audit every SLA breach in one custom operations platform.",
+        "features" => [
+            "Calendar-Aware Clocks",
+            "At-Risk Warnings",
+            "Multi-Tier Escalations",
+            "Breach Audit Reports"
+        ]
+    ],
+    // 157. Sample Request & Lab Dispatch Tracking Software
+    [
+        "title" => "Sample Request & Lab Dispatch Tracking Software",
+        "slug" => "/sample-request-lab-dispatch-software",
+        "keyword" => "sample-request-lab-dispatch-software",
+        "category" => "SAMPLES & LAB DISPATCH",
+        "desc" => "Track sample requests, lab testing queues, chain-of-custody handovers, COA releases and courier dispatches in one custom operations platform.",
+        "features" => [
+            "Sample ID & Intake",
+            "Chain-of-Custody Logs",
+            "COA & Hold Controls",
+            "Courier & POD Tracking"
+        ]
+    ],
 ];
 
 

@@ -271,12 +271,17 @@ RewriteRule ^blog/track-amc-renewals-preventive-visits/?$ track-amc-renewals-pre
 RewriteRule ^blog/multi-branch-stock-audit-checklist/?$ multi-branch-stock-audit-checklist.php [L]
 RewriteRule ^blog/shift-handover-production-logbook-guide/?$ shift-handover-production-logbook-guide.php [L]
 RewriteRule ^blog/equipment-calibration-inspection-compliance-guide/?$ equipment-calibration-inspection-compliance-guide.php [L]
-
 RewriteRule ^blog/subcontractor-billing-milestone-sign-off-guide/?$ subcontractor-billing-milestone-sign-off-guide.php [L]
 RewriteRule ^blog/warranty-claim-replacement-repair-guide/?$ warranty-claim-replacement-repair-guide.php [L]
 RewriteRule ^blog/field-service-job-sheet-dispatch-guide/?$ field-service-job-sheet-dispatch-guide.php [L]
 RewriteRule ^blog/gate-pass-material-inward-outward-checklist/?$ gate-pass-material-inward-outward-checklist.php [L]
 RewriteRule ^blog/multi-warehouse-inventory-reorder-levels-guide/?$ multi-warehouse-inventory-reorder-levels-guide.php [L]
+
+RewriteRule ^blog/vendor-onboarding-kyc-compliance-checklist/?$ vendor-onboarding-kyc-compliance-checklist.php [L]
+RewriteRule ^blog/purchase-requisition-po-approval-workflow-guide/?$ purchase-requisition-po-approval-workflow-guide.php [L]
+RewriteRule ^blog/fleet-maintenance-fuel-expense-tracking-guide/?$ fleet-maintenance-fuel-expense-tracking-guide.php [L]
+RewriteRule ^blog/shift-roster-attendance-overtime-guide/?$ shift-roster-attendance-overtime-guide.php [L]
+RewriteRule ^blog/document-management-version-control-checklist/?$ document-management-version-control-checklist.php [L]
 
 RewriteRule ^gn-keywords/?$ gn-kaywords.php [L,QSA]
 RewriteRule ^mvp-development-services/?$ mvp-development-services.php [L]
@@ -417,7 +422,6 @@ RewriteRule ^fleet-fuel-trip-servicing-software/?$ fleet-fuel-trip-servicing-sof
 RewriteRule ^sales-to-delivery-project-handover-software/?$ sales-to-delivery-project-handover-software.php [L]
 RewriteRule ^warranty-claim-replacement-repair-software/?$ warranty-claim-replacement-repair-software.php [L]
 RewriteRule ^custom-learning-management-system-lms-development/?$ custom-learning-management-system-lms-development.php [L]
-
 RewriteRule ^custom-erp-software-development/?$ custom-erp-software-development.php [L]
 RewriteRule ^amc-contract-renewal-preventive-visit-software/?$ amc-contract-renewal-preventive-visit-software.php [L]
 RewriteRule ^multi-branch-stock-audit-physical-count-software/?$ multi-branch-stock-audit-physical-count-software.php [L]
@@ -428,12 +432,18 @@ RewriteRule ^permit-to-work-safety-clearance-software/?$ permit-to-work-safety-c
 RewriteRule ^contract-renewal-price-escalation-software/?$ contract-renewal-price-escalation-software.php [L]
 RewriteRule ^batch-recall-traceability-software/?$ batch-recall-traceability-software.php [L]
 RewriteRule ^preventive-maintenance-schedule-work-order-software/?$ preventive-maintenance-schedule-work-order-software.php [L]
-
 RewriteRule ^vendor-onboarding-compliance-software/?$ vendor-onboarding-compliance-software.php [L]
 RewriteRule ^purchase-requisition-po-approval-software/?$ purchase-requisition-po-approval-software.php [L]
 RewriteRule ^fleet-maintenance-fuel-tracking-software/?$ fleet-maintenance-fuel-tracking-software.php [L]
 RewriteRule ^shift-roster-attendance-overtime-software/?$ shift-roster-attendance-overtime-software.php [L]
 RewriteRule ^document-management-version-control-software/?$ document-management-version-control-software.php [L]
+
+RewriteRule ^asset-depreciation-fixed-register-software/?$ asset-depreciation-fixed-register-software.php [L]
+RewriteRule ^petty-cash-imprest-expense-software/?$ petty-cash-imprest-expense-software.php [L]
+RewriteRule ^rfq-supplier-quotation-comparison-software/?$ rfq-supplier-quotation-comparison-software.php [L]
+RewriteRule ^sla-breach-escalation-tracking-software/?$ sla-breach-escalation-tracking-software.php [L]
+RewriteRule ^sample-request-lab-dispatch-software/?$ sample-request-lab-dispatch-software.php [L]
+
 # Payment SEO URL
 RewriteCond %{THE_REQUEST} \s/+payment\.php[\s?] [NC]
 RewriteRule ^payment\.php$ https://proximatix.com/payment [R=301,L]
