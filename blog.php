@@ -3066,6 +3066,91 @@ if ($blogDirectorySchemaJson) {
                     Read Complete Guide →
                 </a>
             </article>
+
+            <!-- ARTICLE 163 -->
+            <article class="service-card">
+                <span class="eyebrow">ENTERPRISE FINANCE &amp; ASSET GOVERNANCE</span>
+
+                <h3>Enterprise Fixed Asset Governance &amp; Depreciation Framework</h3>
+
+                <p>
+                    A structured blueprint for multi-location enterprises to unify
+                    capitalization controls, parallel WDV and SLM schedules, custodian
+                    transfers, disposals and audit-ready financial reporting.
+                </p>
+
+                <a href="/blog/enterprise-fixed-asset-depreciation-governance-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 164 -->
+            <article class="service-card">
+                <span class="eyebrow">ENTERPRISE TREASURY &amp; IMPREST CONTROLS</span>
+
+                <h3>Enterprise Petty Cash &amp; Multi-Branch Imprest Control Framework</h3>
+
+                <p>
+                    An enterprise operating model for governing regional cash floats,
+                    digital vouchers, advance settlements, replenishment sign-offs
+                    and statutory audit trails across distributed locations.
+                </p>
+
+                <a href="/blog/enterprise-petty-cash-imprest-control-framework">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 165 -->
+            <article class="service-card">
+                <span class="eyebrow">STRATEGIC SOURCING &amp; BID GOVERNANCE</span>
+
+                <h3>Strategic RFQ Evaluation &amp; Landed-Cost Comparison Guide</h3>
+
+                <p>
+                    An enterprise sourcing blueprint for normalizing supplier bids,
+                    modeling total landed cost, governing multi-round negotiations,
+                    documenting split awards and maintaining defensible audit trails.
+                </p>
+
+                <a href="/blog/strategic-rfq-evaluation-landed-cost-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 166 -->
+            <article class="service-card">
+                <span class="eyebrow">ENTERPRISE SERVICE GOVERNANCE &amp; SLAS</span>
+
+                <h3>Enterprise SLA Governance &amp; Multi-Tier Escalation Blueprint</h3>
+
+                <p>
+                    An enterprise operating model for calendar-aware SLA clocks,
+                    predictive risk thresholds, governed hold states, multi-tier
+                    escalations and verifiable compliance reporting.
+                </p>
+
+                <a href="/blog/enterprise-sla-governance-escalation-blueprint">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 167 -->
+            <article class="service-card">
+                <span class="eyebrow">ENTERPRISE QUALITY &amp; SAMPLE GOVERNANCE</span>
+
+                <h3>Sample Traceability, Chain-of-Custody &amp; COA Governance Guide</h3>
+
+                <p>
+                    An enterprise operating model for sample intake controls,
+                    chain-of-custody verification, quality holds, certificate of
+                    analysis releases and auditable dispatch execution.
+                </p>
+
+                <a href="/blog/sample-traceability-chain-of-custody-coa-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
         </div>
 
     </div>

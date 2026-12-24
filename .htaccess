@@ -276,12 +276,17 @@ RewriteRule ^blog/warranty-claim-replacement-repair-guide/?$ warranty-claim-repl
 RewriteRule ^blog/field-service-job-sheet-dispatch-guide/?$ field-service-job-sheet-dispatch-guide.php [L]
 RewriteRule ^blog/gate-pass-material-inward-outward-checklist/?$ gate-pass-material-inward-outward-checklist.php [L]
 RewriteRule ^blog/multi-warehouse-inventory-reorder-levels-guide/?$ multi-warehouse-inventory-reorder-levels-guide.php [L]
-
 RewriteRule ^blog/vendor-onboarding-kyc-compliance-checklist/?$ vendor-onboarding-kyc-compliance-checklist.php [L]
 RewriteRule ^blog/purchase-requisition-po-approval-workflow-guide/?$ purchase-requisition-po-approval-workflow-guide.php [L]
 RewriteRule ^blog/fleet-maintenance-fuel-expense-tracking-guide/?$ fleet-maintenance-fuel-expense-tracking-guide.php [L]
 RewriteRule ^blog/shift-roster-attendance-overtime-guide/?$ shift-roster-attendance-overtime-guide.php [L]
 RewriteRule ^blog/document-management-version-control-checklist/?$ document-management-version-control-checklist.php [L]
+
+RewriteRule ^blog/enterprise-fixed-asset-depreciation-governance-guide/?$ enterprise-fixed-asset-depreciation-governance-guide.php [L]
+RewriteRule ^blog/enterprise-petty-cash-imprest-control-framework/?$ enterprise-petty-cash-imprest-control-framework.php [L]
+RewriteRule ^blog/strategic-rfq-evaluation-landed-cost-guide/?$ strategic-rfq-evaluation-landed-cost-guide.php [L]
+RewriteRule ^blog/enterprise-sla-governance-escalation-blueprint/?$ enterprise-sla-governance-escalation-blueprint.php [L]
+RewriteRule ^blog/sample-traceability-chain-of-custody-coa-guide/?$ sample-traceability-chain-of-custody-coa-guide.php [L]
 
 RewriteRule ^gn-keywords/?$ gn-kaywords.php [L,QSA]
 RewriteRule ^mvp-development-services/?$ mvp-development-services.php [L]
@@ -437,12 +442,17 @@ RewriteRule ^purchase-requisition-po-approval-software/?$ purchase-requisition-p
 RewriteRule ^fleet-maintenance-fuel-tracking-software/?$ fleet-maintenance-fuel-tracking-software.php [L]
 RewriteRule ^shift-roster-attendance-overtime-software/?$ shift-roster-attendance-overtime-software.php [L]
 RewriteRule ^document-management-version-control-software/?$ document-management-version-control-software.php [L]
-
 RewriteRule ^asset-depreciation-fixed-register-software/?$ asset-depreciation-fixed-register-software.php [L]
 RewriteRule ^petty-cash-imprest-expense-software/?$ petty-cash-imprest-expense-software.php [L]
 RewriteRule ^rfq-supplier-quotation-comparison-software/?$ rfq-supplier-quotation-comparison-software.php [L]
 RewriteRule ^sla-breach-escalation-tracking-software/?$ sla-breach-escalation-tracking-software.php [L]
 RewriteRule ^sample-request-lab-dispatch-software/?$ sample-request-lab-dispatch-software.php [L]
+
+RewriteRule ^intercompany-reconciliation-ledger-matching-software/?$ intercompany-reconciliation-ledger-matching-software.php [L]
+RewriteRule ^debit-note-credit-note-approval-software/?$ debit-note-credit-note-approval-software.php [L]
+RewriteRule ^subcontractor-retention-defect-liability-software/?$ subcontractor-retention-defect-liability-software.php [L]
+RewriteRule ^capex-budget-commitment-tracking-software/?$ capex-budget-commitment-tracking-software.php [L]
+RewriteRule ^customs-duty-bill-of-entry-tracking-software/?$ customs-duty-bill-of-entry-tracking-software.php [L]
 
 # Payment SEO URL
 RewriteCond %{THE_REQUEST} \s/+payment\.php[\s?] [NC]

@@ -2361,6 +2361,76 @@ $servicePages = [
             "Courier & POD Tracking"
         ]
     ],
+    // 158. Intercompany Reconciliation & Ledger Matching Software
+    [
+        "title" => "Intercompany Reconciliation & Ledger Matching Software",
+        "slug" => "/intercompany-reconciliation-ledger-matching-software",
+        "keyword" => "intercompany-reconciliation-ledger-matching-software",
+        "category" => "INTERCOMPANY & MATCHING",
+        "desc" => "Match multi-entity balances, isolate timing and FX variances, resolve intercompany disputes and sign off on close eliminations in one custom finance platform.",
+        "features" => [
+            "Ledger Matching",
+            "FX Variance Rules",
+            "Dispute Workflows",
+            "Close Sign-Off Logs"
+        ]
+    ],
+    // 159. Debit Note & Credit Note Approval Software
+    [
+        "title" => "Debit Note & Credit Note Approval Software",
+        "slug" => "/debit-note-credit-note-approval-software",
+        "keyword" => "debit-note-credit-note-approval-software",
+        "category" => "DEBIT & CREDIT NOTES",
+        "desc" => "Link invoice adjustments, validate tax and variance proofs, route multi-level approvals and track ledger settlements in one custom finance platform.",
+        "features" => [
+            "Invoice & GRN Links",
+            "Reason & Proof Checks",
+            "Tiered Approvals",
+            "Settlement Tracking"
+        ]
+    ],
+    // 160. Subcontractor Retention & Defect Liability Tracking Software
+    [
+        "title" => "Subcontractor Retention & Defect Liability Tracking Software",
+        "slug" => "/subcontractor-retention-defect-liability-software",
+        "keyword" => "subcontractor-retention-defect-liability-software",
+        "category" => "RETENTION & DLP",
+        "desc" => "Track retention deductions, defect liability windows, snag closures, bank guarantees and release approvals in one custom project finance platform.",
+        "features" => [
+            "Retention Ledgers",
+            "DLP Expiry Alerts",
+            "Snag Verification",
+            "BG & Release Logs"
+        ]
+    ],
+    // 161. Capex Budget & Commitment Tracking Software
+    [
+        "title" => "Capex Budget & Commitment Tracking Software",
+        "slug" => "/capex-budget-commitment-tracking-software",
+        "keyword" => "capex-budget-commitment-tracking-software",
+        "category" => "CAPEX & COMMITMENTS",
+        "desc" => "Track approved capital budgets, open PO commitments, actual spend, variance approvals and audit reports in one custom finance platform.",
+        "features" => [
+            "Baseline Budgets",
+            "PO Encumbrance",
+            "Overrun Guardrails",
+            "Variance Reports"
+        ]
+    ],
+    // 162. Customs Duty & Bill of Entry Tracking Software
+    [
+        "title" => "Customs Duty & Bill of Entry Tracking Software",
+        "slug" => "/customs-duty-bill-of-entry-tracking-software",
+        "keyword" => "customs-duty-bill-of-entry-tracking-software",
+        "category" => "CUSTOMS & BOE",
+        "desc" => "Track Bills of Entry, duty challans, CHA clearance stages, demurrage warnings and landed-cost reconciliations in one custom import operations platform.",
+        "features" => [
+            "BOE Master Links",
+            "Duty Challan Logs",
+            "Demurrage Alerts",
+            "CHA & Audit Reports"
+        ]
+    ],
 ];
 
 
