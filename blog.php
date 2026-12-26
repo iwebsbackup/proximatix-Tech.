@@ -3151,6 +3151,91 @@ if ($blogDirectorySchemaJson) {
                     Read Complete Guide →
                 </a>
             </article>
+
+            <!-- ARTICLE 168 -->
+            <article class="service-card">
+                <span class="eyebrow">ENTERPRISE CONSOLIDATION &amp; CLOSE CONTROLS</span>
+
+                <h3>Intercompany Reconciliation &amp; Close Elimination Governance Guide</h3>
+
+                <p>
+                    An enterprise operating model for entity-to-entity ledger
+                    matching, FX tolerance policies, dispute workflows, elimination
+                    sign-offs and audit-ready consolidation reporting.
+                </p>
+
+                <a href="/blog/intercompany-reconciliation-close-elimination-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 169 -->
+            <article class="service-card">
+                <span class="eyebrow">AP/AR ADJUSTMENT &amp; TAX GOVERNANCE</span>
+
+                <h3>Debit Note &amp; Credit Note Governance Framework for Audit-Ready AP/AR</h3>
+
+                <p>
+                    An enterprise operating model for invoice linkages, reason-code
+                    controls, tax validations, tiered sign-offs, settlement aging
+                    and statutory audit trails.
+                </p>
+
+                <a href="/blog/debit-credit-note-governance-approval-framework">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 170 -->
+            <article class="service-card">
+                <span class="eyebrow">PROJECT FINANCE &amp; DLP GOVERNANCE</span>
+
+                <h3>Subcontractor Retention Money &amp; DLP Release Control Blueprint</h3>
+
+                <p>
+                    An enterprise operating model for retention ledgers, defect
+                    liability timelines, snag clearances, bank guarantees and
+                    audit-ready release approvals.
+                </p>
+
+                <a href="/blog/subcontractor-retention-dlp-release-control-blueprint">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 171 -->
+            <article class="service-card">
+                <span class="eyebrow">CAPITAL ALLOCATION &amp; OVERRUN CONTROLS</span>
+
+                <h3>Enterprise Capex Budget, Commitment &amp; Overrun Governance Guide</h3>
+
+                <p>
+                    An enterprise operating model for baseline capital budgets,
+                    live PO encumbrances, variation controls, reallocation approvals
+                    and audit-ready variance reporting.
+                </p>
+
+                <a href="/blog/enterprise-capex-budget-commitment-governance-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 172 -->
+            <article class="service-card">
+                <span class="eyebrow">IMPORT COMPLIANCE &amp; DUTY GOVERNANCE</span>
+
+                <h3>Customs Duty, Bill of Entry &amp; Import Reconciliation Governance Guide</h3>
+
+                <p>
+                    An enterprise operating model for BOE master linkage, duty
+                    challan controls, CHA invoice verification, demurrage alerts
+                    and audit-ready import reconciliations.
+                </p>
+
+                <a href="/blog/customs-duty-bill-of-entry-reconciliation-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
         </div>
 
     </div>

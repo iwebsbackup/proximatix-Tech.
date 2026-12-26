@@ -281,12 +281,19 @@ RewriteRule ^blog/purchase-requisition-po-approval-workflow-guide/?$ purchase-re
 RewriteRule ^blog/fleet-maintenance-fuel-expense-tracking-guide/?$ fleet-maintenance-fuel-expense-tracking-guide.php [L]
 RewriteRule ^blog/shift-roster-attendance-overtime-guide/?$ shift-roster-attendance-overtime-guide.php [L]
 RewriteRule ^blog/document-management-version-control-checklist/?$ document-management-version-control-checklist.php [L]
-
 RewriteRule ^blog/enterprise-fixed-asset-depreciation-governance-guide/?$ enterprise-fixed-asset-depreciation-governance-guide.php [L]
 RewriteRule ^blog/enterprise-petty-cash-imprest-control-framework/?$ enterprise-petty-cash-imprest-control-framework.php [L]
 RewriteRule ^blog/strategic-rfq-evaluation-landed-cost-guide/?$ strategic-rfq-evaluation-landed-cost-guide.php [L]
 RewriteRule ^blog/enterprise-sla-governance-escalation-blueprint/?$ enterprise-sla-governance-escalation-blueprint.php [L]
 RewriteRule ^blog/sample-traceability-chain-of-custody-coa-guide/?$ sample-traceability-chain-of-custody-coa-guide.php [L]
+
+RewriteRule ^blog/intercompany-reconciliation-close-elimination-guide/?$ intercompany-reconciliation-close-elimination-guide.php [L]
+RewriteRule ^blog/debit-credit-note-governance-approval-framework/?$ debit-credit-note-governance-approval-framework.php [L]
+RewriteRule ^blog/subcontractor-retention-dlp-release-control-blueprint/?$ subcontractor-retention-dlp-release-control-blueprint.php [L]
+RewriteRule ^blog/enterprise-capex-budget-commitment-governance-guide/?$ enterprise-capex-budget-commitment-governance-guide.php [L]
+RewriteRule ^blog/customs-duty-bill-of-entry-reconciliation-guide/?$ customs-duty-bill-of-entry-reconciliation-guide.php [L]
+
+
 
 RewriteRule ^gn-keywords/?$ gn-kaywords.php [L,QSA]
 RewriteRule ^mvp-development-services/?$ mvp-development-services.php [L]
@@ -447,12 +454,17 @@ RewriteRule ^petty-cash-imprest-expense-software/?$ petty-cash-imprest-expense-s
 RewriteRule ^rfq-supplier-quotation-comparison-software/?$ rfq-supplier-quotation-comparison-software.php [L]
 RewriteRule ^sla-breach-escalation-tracking-software/?$ sla-breach-escalation-tracking-software.php [L]
 RewriteRule ^sample-request-lab-dispatch-software/?$ sample-request-lab-dispatch-software.php [L]
-
 RewriteRule ^intercompany-reconciliation-ledger-matching-software/?$ intercompany-reconciliation-ledger-matching-software.php [L]
 RewriteRule ^debit-note-credit-note-approval-software/?$ debit-note-credit-note-approval-software.php [L]
 RewriteRule ^subcontractor-retention-defect-liability-software/?$ subcontractor-retention-defect-liability-software.php [L]
 RewriteRule ^capex-budget-commitment-tracking-software/?$ capex-budget-commitment-tracking-software.php [L]
 RewriteRule ^customs-duty-bill-of-entry-tracking-software/?$ customs-duty-bill-of-entry-tracking-software.php [L]
+
+RewriteRule ^gst-reconciliation-gstr-2b-matching-software/?$ gst-reconciliation-gstr-2b-matching-software.php [L]
+RewriteRule ^tds-deduction-challan-return-filing-software/?$ tds-deduction-challan-return-filing-software.php [L]
+RewriteRule ^e-way-bill-transporter-dispatch-control-software/?$ e-way-bill-transporter-dispatch-control-software.php [L]
+RewriteRule ^landed-cost-import-shipment-costing-software/?$ landed-cost-import-shipment-costing-software.php [L]
+RewriteRule ^consignment-stock-dealer-aging-tracking-software/?$ consignment-stock-dealer-aging-tracking-software.php [L]
 
 # Payment SEO URL
 RewriteCond %{THE_REQUEST} \s/+payment\.php[\s?] [NC]

@@ -2431,6 +2431,76 @@ $servicePages = [
             "CHA & Audit Reports"
         ]
     ],
+    // 163. GST Reconciliation & GSTR-2B Matching Software
+    [
+        "title" => "GST Reconciliation & GSTR-2B Matching Software",
+        "slug" => "/gst-reconciliation-gstr-2b-matching-software",
+        "keyword" => "gst-reconciliation-gstr-2b-matching-software",
+        "category" => "GST & ITC MATCHING",
+        "desc" => "Match purchase registers against return statements, isolate tax variances, track vendor follow-ups and export audit-ready ITC reports in one custom finance platform.",
+        "features" => [
+            "Multi-GSTIN Ingestion",
+            "Invoice Matching Rules",
+            "ITC & Hold Queues",
+            "Period Lock & Audits"
+        ]
+    ],
+    // 164. TDS Deduction, Challan & Return Filing Software
+    [
+        "title" => "TDS Deduction, Challan & Return Filing Software",
+        "slug" => "/tds-deduction-challan-return-filing-software",
+        "keyword" => "tds-deduction-challan-return-filing-software",
+        "category" => "TDS & CHALLANS",
+        "desc" => "Track section-wise deductions, PAN/TAN validations, challan deposits, quarterly return readiness and certificate logs in one custom finance platform.",
+        "features" => [
+            "Section & Limit Rules",
+            "PAN & Certificate Caps",
+            "Challan Alerts",
+            "Quarterly Audit Logs"
+        ]
+    ],
+    // 165. E-Way Bill & Transporter Dispatch Control Software
+    [
+        "title" => "E-Way Bill & Transporter Dispatch Control Software",
+        "slug" => "/e-way-bill-transporter-dispatch-control-software",
+        "keyword" => "e-way-bill-transporter-dispatch-control-software",
+        "category" => "E-WAY & DISPATCH",
+        "desc" => "Track e-way bill validity, Part-B vehicle updates, transporter handovers, proof-of-delivery logs and freight audits in one custom logistics platform.",
+        "features" => [
+            "EWB & Challan Links",
+            "Validity Alerts",
+            "Part-B Vehicle Logs",
+            "POD & Freight Audits"
+        ]
+    ],
+    // 166. Landed Cost & Import Shipment Costing Software
+    [
+        "title" => "Landed Cost & Import Shipment Costing Software",
+        "slug" => "/landed-cost-import-shipment-costing-software",
+        "keyword" => "landed-cost-import-shipment-costing-software",
+        "category" => "LANDED COSTING",
+        "desc" => "Allocate freight, customs duties, insurance, port fees and variance adjustments to every imported shipment and SKU in one custom finance platform.",
+        "features" => [
+            "Shipment Cost Rollups",
+            "Allocation Rules",
+            "Provisional True-Ups",
+            "SKU Variance Reports"
+        ]
+    ],
+    // 167. Consignment Stock & Dealer Aging Tracking Software
+    [
+        "title" => "Consignment Stock & Dealer Aging Tracking Software",
+        "slug" => "/consignment-stock-dealer-aging-tracking-software",
+        "keyword" => "consignment-stock-dealer-aging-tracking-software",
+        "category" => "CONSIGNMENT & AGING",
+        "desc" => "Track consignment dispatches, dealer stock balances, aging buckets, consumption reconciliations and audit histories in one custom inventory platform.",
+        "features" => [
+            "Dealer Stock Ledgers",
+            "Aging & Expiry Alerts",
+            "Usage Reconciliation",
+            "Return & Audit Logs"
+        ]
+    ],
 ];
 
 
