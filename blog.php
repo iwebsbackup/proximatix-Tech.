@@ -3236,6 +3236,91 @@ if ($blogDirectorySchemaJson) {
                     Read Complete Guide →
                 </a>
             </article>
+
+            <!-- ARTICLE 173 -->
+            <article class="service-card">
+                <span class="eyebrow">TAX CLOSE &amp; ITC GOVERNANCE</span>
+
+                <h3>GST Reconciliation &amp; GSTR-2B ITC Governance Guide</h3>
+
+                <p>
+                    An enterprise operating model for multi-GSTIN register matching,
+                    tolerance policies, vendor follow-up queues, payout holds and
+                    audit-ready ITC close packages.
+                </p>
+
+                <a href="/blog/gst-reconciliation-gstr-2b-itc-governance-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 174 -->
+            <article class="service-card">
+                <span class="eyebrow">WITHHOLDING TAX &amp; FILING GOVERNANCE</span>
+
+                <h3>TDS Deduction, Challan &amp; Return Filing Compliance Framework</h3>
+
+                <p>
+                    An enterprise operating model for section-wise withholding rules,
+                    PAN/TAN validations, challan deposit SLAs, certificate tracking
+                    and audit-ready quarterly filings.
+                </p>
+
+                <a href="/blog/tds-deduction-challan-return-compliance-framework">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 175 -->
+            <article class="service-card">
+                <span class="eyebrow">TRANSIT &amp; DISPATCH GOVERNANCE</span>
+
+                <h3>E-Way Bill &amp; Transporter Dispatch Compliance Blueprint</h3>
+
+                <p>
+                    An enterprise operating model for e-way bill linkages, Part-B
+                    vehicle logs, validity alerts, carrier SLAs, POD controls and
+                    audit-ready transit trails.
+                </p>
+
+                <a href="/blog/e-way-bill-transporter-dispatch-compliance-blueprint">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 176 -->
+            <article class="service-card">
+                <span class="eyebrow">IMPORT &amp; SKU COSTING GOVERNANCE</span>
+
+                <h3>Enterprise Landed Cost &amp; Import Shipment Costing Guide</h3>
+
+                <p>
+                    An enterprise operating model for freight and duty allocation,
+                    provisional-to-final true-ups, FX rate snapshots, variance
+                    alerts and audit-ready SKU costing.
+                </p>
+
+                <a href="/blog/enterprise-landed-cost-import-shipment-costing-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 177 -->
+            <article class="service-card">
+                <span class="eyebrow">CONSIGNMENT &amp; AGING GOVERNANCE</span>
+
+                <h3>Consignment Stock &amp; Dealer Aging Control Governance Guide</h3>
+
+                <p>
+                    An enterprise operating model for consignment ledgers, dealer
+                    aging buckets, consumption matching, return approvals and
+                    audit-ready stock confirmations.
+                </p>
+
+                <a href="/blog/consignment-stock-dealer-aging-governance-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
         </div>
 
     </div>

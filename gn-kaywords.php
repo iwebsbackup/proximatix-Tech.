@@ -2501,6 +2501,76 @@ $servicePages = [
             "Return & Audit Logs"
         ]
     ],
+    // 168. RCM & Advance License Tracking Software
+    [
+        "title" => "RCM & Advance License Tracking Software",
+        "slug" => "/rcm-advance-license-tracking-software",
+        "keyword" => "rcm-advance-license-tracking-software",
+        "category" => "EXIM & LICENSES",
+        "desc" => "Track duty-exempt licenses, export obligation balances, BOM consumption, expiry alerts and redemption packs in one custom EXIM platform.",
+        "features" => [
+            "License & RCM Ledgers",
+            "BOE & Shipping Links",
+            "Expiry Alerts",
+            "EODC Audit Logs"
+        ]
+    ],
+    // 169. EPCG Obligation & Export Monitoring Software
+    [
+        "title" => "EPCG Obligation & Export Monitoring Software",
+        "slug" => "/epcg-obligation-export-monitoring-software",
+        "keyword" => "epcg-obligation-export-monitoring-software",
+        "category" => "EPCG & EXPORTS",
+        "desc" => "Track duty-saved balances, block-period export targets, linked shipping bills, renewal alerts and EODC audit packs in one custom EXIM platform.",
+        "features" => [
+            "Duty-Saved Ledgers",
+            "Block Target Tracking",
+            "Renewal Alerts",
+            "Closure Audit Logs"
+        ]
+    ],
+    // 170. Scrap Valuation, Auction & Gate-Pass Software
+    [
+        "title" => "Scrap Valuation, Auction & Gate-Pass Software",
+        "slug" => "/scrap-valuation-auction-gate-pass-software",
+        "keyword" => "scrap-valuation-auction-gate-pass-software",
+        "category" => "SCRAP & GATE-PASS",
+        "desc" => "Track scrap lot grading, reserve valuations, auction approvals, weighbridge checks, gate-pass dispatches and audit trails in one custom plant platform.",
+        "features" => [
+            "Lot & Rate Ledgers",
+            "Auction Approvals",
+            "Weighbridge Checks",
+            "Gate-Pass Audit Logs"
+        ]
+    ],
+    // 171. Job-Work Challan & Material Reconciliation Software
+    [
+        "title" => "Job-Work Challan & Material Reconciliation Software",
+        "slug" => "/job-work-challan-material-reconciliation-software",
+        "keyword" => "job-work-challan-material-reconciliation-software",
+        "category" => "JOB-WORK & CHALLANS",
+        "desc" => "Track outward challans, BOM consumption, partial returns, scrap variances, due-date alerts and audit trails in one custom manufacturing platform.",
+        "features" => [
+            "Challan Issue Ledgers",
+            "BOM Yield Matching",
+            "Return Alerts",
+            "Scrap & Audit Logs"
+        ]
+    ],
+    // 172. Bank Guarantee & LC Expiry Tracking Software
+    [
+        "title" => "Bank Guarantee & LC Expiry Tracking Software",
+        "slug" => "/bank-guarantee-lc-expiry-tracking-software",
+        "keyword" => "bank-guarantee-lc-expiry-tracking-software",
+        "category" => "BG & LC TRACKING",
+        "desc" => "Track bank guarantees, letters of credit, claim windows, amendments, credit-line utilization and renewal alerts in one custom treasury platform.",
+        "features" => [
+            "BG & LC Ledgers",
+            "Claim Window Alerts",
+            "Limit & Margin Checks",
+            "Amendment Audit Logs"
+        ]
+    ],
 ];
 
 
