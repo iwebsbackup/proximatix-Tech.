@@ -2571,7 +2571,78 @@ $servicePages = [
             "Amendment Audit Logs"
         ]
     ],
+    // 173. Bonded Warehouse & Duty-Deferred Inventory Software
+    [
+        "title" => "Bonded Warehouse & Duty-Deferred Inventory Software",
+        "slug" => "/bonded-warehouse-duty-deferred-inventory-software",
+        "keyword" => "bonded-warehouse-duty-deferred-inventory-software",
+        "category" => "BONDED & EXIM",
+        "desc" => "Track in-bond stock, ex-bond clearances, deferred duty ledgers, expiry alerts and audit packs in one custom warehouse platform.",
+        "features" => [
+            "In-Bond Ledgers",
+            "Ex-Bond Matching",
+            "Expiry Alerts",
+            "Duty Audit Logs"
+        ]
+    ],
+    // 174. HSN Classification, Tariff Lookup & Duty Rule Software
+    [
+        "title" => "HSN Classification, Tariff Lookup & Duty Rule Software",
+        "slug" => "/hsn-classification-tariff-lookup-duty-software",
+        "keyword" => "hsn-classification-tariff-lookup-duty-software",
+        "category" => "TARIFF & RULES",
+        "desc" => "Validate HSN codes, lookup effective tariff rates, manage duty rulings, route approvals and keep audit-ready masters in one custom platform.",
+        "features" => [
+            "HSN & Rate Ledgers",
+            "SKU Classification",
+            "Date Lookup Engine",
+            "Approval Audit Logs"
+        ]
+    ],
+    // 175. Debit Note, Credit Note & Vendor Settlement Software
+    [
+        "title" => "Debit Note, Credit Note & Vendor Settlement Software",
+        "slug" => "/debit-note-credit-note-vendor-settlement-software",
+        "keyword" => "debit-note-credit-note-vendor-settlement-software",
+        "category" => "AP & SETTLEMENT",
+        "desc" => "Track debit and credit notes, variance approvals, tax impacts, payment knock-offs and supplier audit trails in one custom AP platform.",
+        "features" => [
+            "Note & Variance Ledgers",
+            "Tolerance Approvals",
+            "Knock-Off Controls",
+            "Settlement Audit Logs"
+        ]
+    ],
+    // 176. Provisional PO, Rate Contract & Price Revision Software
+    [
+        "title" => "Provisional PO, Rate Contract & Price Revision Software",
+        "slug" => "/provisional-po-rate-contract-price-revision-software",
+        "keyword" => "provisional-po-rate-contract-price-revision-software",
+        "category" => "PO & PRICING",
+        "desc" => "Track provisional purchase orders, rate contracts, price variation formulas, retroactive settlements and audit logs in one custom procurement platform.",
+        "features" => [
+            "Rate Contract Ledgers",
+            "Provisional PO Views",
+            "PVC Approval Queues",
+            "Retroactive Audit Logs"
+        ]
+    ],
+    // 177. Audit Trail, Period Lock & Maker-Checker Control Software
+    [
+        "title" => "Audit Trail, Period Lock & Maker-Checker Control Software",
+        "slug" => "/audit-trail-period-lock-maker-checker-software",
+        "keyword" => "audit-trail-period-lock-maker-checker-software",
+        "category" => "AUDIT & LOCKS",
+        "desc" => "Enforce maker-checker approvals, period locks, field-level change diffs, exception escalations and audit trails in one custom governance platform.",
+        "features" => [
+            "Immutable Diff Logs",
+            "Maker-Checker Queues",
+            "Period Lock States",
+            "Reopen Audit Trails"
+        ]
+    ],
 ];
+
 
 
 // ================= HELPER FUNCTION =================

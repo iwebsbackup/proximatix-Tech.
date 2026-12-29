@@ -3321,6 +3321,91 @@ if ($blogDirectorySchemaJson) {
                     Read Complete Guide →
                 </a>
             </article>
+
+            <!-- ARTICLE 178 -->
+            <article class="service-card">
+                <span class="eyebrow">EXIM &amp; LICENSE GOVERNANCE</span>
+
+                <h3>RCM &amp; Advance License Obligation Governance Guide</h3>
+
+                <p>
+                    An enterprise operating model for duty-exempt ledgers, BOM norm
+                    reconciliations, shipping-bill linkages, expiry alerts and
+                    EODC audit dossiers.
+                </p>
+
+                <a href="/blog/rcm-advance-license-obligation-governance-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 179 -->
+            <article class="service-card">
+                <span class="eyebrow">EPCG &amp; OBLIGATION GOVERNANCE</span>
+
+                <h3>EPCG Block Period &amp; EODC Compliance Framework</h3>
+
+                <p>
+                    An enterprise operating model for duty-saved ledgers, block-period
+                    export targets, shipping-bill locks, renewal alerts and EODC
+                    closure packs.
+                </p>
+
+                <a href="/blog/epcg-block-period-eodc-compliance-framework">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 180 -->
+            <article class="service-card">
+                <span class="eyebrow">YARD &amp; DISPOSAL GOVERNANCE</span>
+
+                <h3>Industrial Scrap Valuation, Auction &amp; Gate-Pass Controls</h3>
+
+                <p>
+                    An enterprise operating model for scrap grading, reserve pricing,
+                    auction approvals, weighbridge tolerances, gate passes and audit
+                    trails.
+                </p>
+
+                <a href="/blog/industrial-scrap-valuation-auction-gate-pass-controls">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 181 -->
+            <article class="service-card">
+                <span class="eyebrow">SUBCONTRACTING &amp; CHALLAN GOVERNANCE</span>
+
+                <h3>Job-Work Challan, BOM Yield &amp; Material Audit Guide</h3>
+
+                <p>
+                    An enterprise operating model for outward challan ledgers, BOM
+                    yield matching, partial returns, scrap tolerances and audit-ready
+                    closures.
+                </p>
+
+                <a href="/blog/job-work-challan-bom-yield-material-audit-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 182 -->
+            <article class="service-card">
+                <span class="eyebrow">TREASURY &amp; INSTRUMENT GOVERNANCE</span>
+
+                <h3>Bank Guarantee &amp; LC Expiry Governance Framework</h3>
+
+                <p>
+                    An enterprise operating model for bank guarantee and LC ledgers,
+                    claim-window alerts, amendment controls, margin tracking and
+                    audit-ready releases.
+                </p>
+
+                <a href="/blog/bank-guarantee-lc-expiry-governance-framework">
+                    Read Complete Guide →
+                </a>
+            </article>
         </div>
 
     </div>
