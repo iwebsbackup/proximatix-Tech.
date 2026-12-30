@@ -2641,6 +2641,76 @@ $servicePages = [
             "Reopen Audit Trails"
         ]
     ],
+    // 178. Backorder, Allocation & Order Prioritization Software
+    [
+        "title" => "Backorder, Allocation & Order Prioritization Software",
+        "slug" => "/backorder-allocation-order-prioritization-software",
+        "keyword" => "backorder-allocation-order-prioritization-software",
+        "category" => "ORDER ALLOCATION",
+        "desc" => "Manage backorder queues, stock allocation rules, SLA priorities, override approvals and dispatch audit trails in one custom platform.",
+        "features" => [
+            "Backorder Ledgers",
+            "Stock Allocation Rules",
+            "Override Approvals",
+            "Dispatch Audit Logs"
+        ]
+    ],
+    // 179. Safety Stock, Reorder Point & Demand Forecasting Software
+    [
+        "title" => "Safety Stock, Reorder Point & Demand Forecasting Software",
+        "slug" => "/safety-stock-reorder-point-demand-forecasting-software",
+        "keyword" => "safety-stock-reorder-point-demand-forecasting-software",
+        "category" => "DEMAND & ROP",
+        "desc" => "Calculate safety buffers, reorder points, forecast overrides, stockout alerts and replenishment audit logs in one custom planning platform.",
+        "features" => [
+            "Buffer & ROP Ledgers",
+            "Lead-Time Calculations",
+            "Override Queues",
+            "Forecast Audit Logs"
+        ]
+    ],
+    // 180. Subcontractor Capacity, Line Loading & Shift Planning Software
+    [
+        "title" => "Subcontractor Capacity, Line Loading & Shift Planning Software",
+        "slug" => "/subcontractor-capacity-line-loading-shift-planning-software",
+        "keyword" => "subcontractor-capacity-line-loading-shift-planning-software",
+        "category" => "CAPACITY & SHIFTS",
+        "desc" => "Balance subcontractor capacities, line loading, shift calendars, overload approvals and production audit logs in one custom planning platform.",
+        "features" => [
+            "Capacity & Shift Ledgers",
+            "Line Loading Views",
+            "Overload Approvals",
+            "Schedule Audit Logs"
+        ]
+    ],
+    // 181. Freight Audit, Carrier Billing & Detention Tracking Software
+    [
+        "title" => "Freight Audit, Carrier Billing & Detention Tracking Software",
+        "slug" => "/freight-audit-carrier-billing-detention-tracking-software",
+        "keyword" => "freight-audit-carrier-billing-detention-tracking-software",
+        "category" => "FREIGHT & AUDIT",
+        "desc" => "Reconcile carrier invoices, lane tariffs, detention windows, variance approvals and settlement audit logs in one custom logistics platform.",
+        "features" => [
+            "Rate Card Matching",
+            "Detention Ledgers",
+            "Variance Queues",
+            "Settlement Audit Logs"
+        ]
+    ],
+    // 182. TDS, TCS & Withholding Tax Reconciliation Software
+    [
+        "title" => "TDS, TCS & Withholding Tax Reconciliation Software",
+        "slug" => "/tds-tcs-withholding-tax-reconciliation-software",
+        "keyword" => "tds-tcs-withholding-tax-reconciliation-software",
+        "category" => "TDS & TCS AUDIT",
+        "desc" => "Reconcile TDS and TCS deductions, challan deposits, PAN checks, certificate credits and audit trails in one custom tax platform.",
+        "features" => [
+            "Deduction Ledgers",
+            "Challan Matching",
+            "Certificate Tracking",
+            "Tax Audit Packs"
+        ]
+    ],
 ];
 
 

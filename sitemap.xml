@@ -2372,4 +2372,64 @@
   <changefreq>monthly</changefreq>
   <priority>0.8</priority>
 </url>
+<url>
+  <loc>https://proximatix.com/blog/bonded-warehouse-duty-deferred-inventory-governance-guide</loc>
+  <lastmod>2026-12-30</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.7</priority>
+</url>
+<url>
+  <loc>https://proximatix.com/blog/hsn-classification-tariff-lookup-duty-compliance-guide</loc>
+  <lastmod>2026-12-30</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.7</priority>
+</url>
+<url>
+  <loc>https://proximatix.com/blog/debit-note-credit-note-vendor-settlement-control-guide</loc>
+  <lastmod>2026-12-30</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.7</priority>
+</url>
+<url>
+  <loc>https://proximatix.com/blog/provisional-po-rate-contract-price-revision-governance-guide</loc>
+  <lastmod>2026-12-30</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.7</priority>
+</url>
+<url>
+  <loc>https://proximatix.com/blog/audit-trail-period-lock-maker-checker-governance-framework</loc>
+  <lastmod>2026-12-30</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.7</priority>
+</url>
+<url>
+  <loc>https://proximatix.com/backorder-allocation-order-prioritization-software</loc>
+  <lastmod>2026-12-30</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>https://proximatix.com/safety-stock-reorder-point-demand-forecasting-software</loc>
+  <lastmod>2026-12-30</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>https://proximatix.com/subcontractor-capacity-line-loading-shift-planning-software</loc>
+  <lastmod>2026-12-30</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>https://proximatix.com/freight-audit-carrier-billing-detention-tracking-software</loc>
+  <lastmod>2026-12-30</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>https://proximatix.com/tds-tcs-withholding-tax-reconciliation-software</loc>
+  <lastmod>2026-12-30</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+</url>
 </urlset>

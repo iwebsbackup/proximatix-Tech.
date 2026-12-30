@@ -296,12 +296,17 @@ RewriteRule ^blog/tds-deduction-challan-return-compliance-framework/?$ tds-deduc
 RewriteRule ^blog/e-way-bill-transporter-dispatch-compliance-blueprint/?$ e-way-bill-transporter-dispatch-compliance-blueprint.php [L]
 RewriteRule ^blog/enterprise-landed-cost-import-shipment-costing-guide/?$ enterprise-landed-cost-import-shipment-costing-guide.php [L]
 RewriteRule ^blog/consignment-stock-dealer-aging-governance-guide/?$ consignment-stock-dealer-aging-governance-guide.php [L]
-
 RewriteRule ^blog/rcm-advance-license-obligation-governance-guide/?$ rcm-advance-license-obligation-governance-guide.php [L]
 RewriteRule ^blog/epcg-block-period-eodc-compliance-framework/?$ epcg-block-period-eodc-compliance-framework.php [L]
 RewriteRule ^blog/industrial-scrap-valuation-auction-gate-pass-controls/?$ industrial-scrap-valuation-auction-gate-pass-controls.php [L]
 RewriteRule ^blog/job-work-challan-bom-yield-material-audit-guide/?$ job-work-challan-bom-yield-material-audit-guide.php [L]
 RewriteRule ^blog/bank-guarantee-lc-expiry-governance-framework/?$ bank-guarantee-lc-expiry-governance-framework.php [L]
+
+RewriteRule ^blog/bonded-warehouse-duty-deferred-inventory-governance-guide/?$ bonded-warehouse-duty-deferred-inventory-governance-guide.php [L]
+RewriteRule ^blog/hsn-classification-tariff-lookup-duty-compliance-guide/?$ hsn-classification-tariff-lookup-duty-compliance-guide.php [L]
+RewriteRule ^blog/debit-note-credit-note-vendor-settlement-control-guide/?$ debit-note-credit-note-vendor-settlement-control-guide.php [L]
+RewriteRule ^blog/provisional-po-rate-contract-price-revision-governance-guide/?$ provisional-po-rate-contract-price-revision-governance-guide.php [L]
+RewriteRule ^blog/audit-trail-period-lock-maker-checker-governance-framework/?$ audit-trail-period-lock-maker-checker-governance-framework.php [L]
 
 
 RewriteRule ^gn-keywords/?$ gn-kaywords.php [L,QSA]
@@ -478,12 +483,18 @@ RewriteRule ^epcg-obligation-export-monitoring-software/?$ epcg-obligation-expor
 RewriteRule ^scrap-valuation-auction-gate-pass-software/?$ scrap-valuation-auction-gate-pass-software.php [L]
 RewriteRule ^job-work-challan-material-reconciliation-software/?$ job-work-challan-material-reconciliation-software.php [L]
 RewriteRule ^bank-guarantee-lc-expiry-tracking-software/?$ bank-guarantee-lc-expiry-tracking-software.php [L]
-
 RewriteRule ^bonded-warehouse-duty-deferred-inventory-software/?$ bonded-warehouse-duty-deferred-inventory-software.php [L]
 RewriteRule ^hsn-classification-tariff-lookup-duty-software/?$ hsn-classification-tariff-lookup-duty-software.php [L]
 RewriteRule ^debit-note-credit-note-vendor-settlement-software/?$ debit-note-credit-note-vendor-settlement-software.php [L]
 RewriteRule ^provisional-po-rate-contract-price-revision-software/?$ provisional-po-rate-contract-price-revision-software.php [L]
 RewriteRule ^audit-trail-period-lock-maker-checker-software/?$ audit-trail-period-lock-maker-checker-software.php [L]
+
+RewriteRule ^backorder-allocation-order-prioritization-software/?$ backorder-allocation-order-prioritization-software.php [L]
+RewriteRule ^safety-stock-reorder-point-demand-forecasting-software/?$ safety-stock-reorder-point-demand-forecasting-software.php [L]
+RewriteRule ^subcontractor-capacity-line-loading-shift-planning-software/?$ subcontractor-capacity-line-loading-shift-planning-software.php [L]
+RewriteRule ^freight-audit-carrier-billing-detention-tracking-software/?$ freight-audit-carrier-billing-detention-tracking-software.php [L]
+RewriteRule ^tds-tcs-withholding-tax-reconciliation-software/?$ tds-tcs-withholding-tax-reconciliation-software.php [L]
+
 
 # Payment SEO URL
 RewriteCond %{THE_REQUEST} \s/+payment\.php[\s?] [NC]

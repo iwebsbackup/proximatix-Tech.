@@ -3406,6 +3406,91 @@ if ($blogDirectorySchemaJson) {
                     Read Complete Guide →
                 </a>
             </article>
+
+            <!-- ARTICLE 183 -->
+            <article class="service-card">
+                <span class="eyebrow">BONDED &amp; EXIM GOVERNANCE</span>
+
+                <h3>Bonded Warehouse &amp; Duty-Deferred Inventory Governance Guide</h3>
+
+                <p>
+                    An enterprise operating model for in-bond ledgers, ex-bond
+                    clearances, deferred duty exposure, expiry alerts and customs
+                    audit dossiers.
+                </p>
+
+                <a href="/blog/bonded-warehouse-duty-deferred-inventory-governance-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 184 -->
+            <article class="service-card">
+                <span class="eyebrow">TARIFF &amp; CLASSIFICATION GOVERNANCE</span>
+
+                <h3>HSN Classification, Tariff Lookup &amp; Duty Rule Compliance Guide</h3>
+
+                <p>
+                    An enterprise operating model for HSN masters, effective-date
+                    tariff lookups, exemption rulings, approval gates and audit
+                    trails.
+                </p>
+
+                <a href="/blog/hsn-classification-tariff-lookup-duty-compliance-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 185 -->
+            <article class="service-card">
+                <span class="eyebrow">AP &amp; SETTLEMENT GOVERNANCE</span>
+
+                <h3>Debit Note, Credit Note &amp; Vendor Settlement Control Guide</h3>
+
+                <p>
+                    An enterprise operating model for variance notes, tiered
+                    approvals, knock-off locks, tax alignment and audit-ready
+                    supplier reconciliations.
+                </p>
+
+                <a href="/blog/debit-note-credit-note-vendor-settlement-control-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 186 -->
+            <article class="service-card">
+                <span class="eyebrow">PROCUREMENT &amp; PRICING GOVERNANCE</span>
+
+                <h3>Provisional PO, Rate Contract &amp; Price Revision Governance Guide</h3>
+
+                <p>
+                    An enterprise operating model for rate contracts, provisional
+                    POs, PVC formulas, retroactive GRN true-ups and audit-ready
+                    settlements.
+                </p>
+
+                <a href="/blog/provisional-po-rate-contract-price-revision-governance-guide">
+                    Read Complete Guide →
+                </a>
+            </article>
+
+            <!-- ARTICLE 187 -->
+            <article class="service-card">
+                <span class="eyebrow">GOVERNANCE &amp; CLOSE FRAMEWORK</span>
+
+                <h3>Audit Trail, Period Lock &amp; Maker-Checker Governance Framework</h3>
+
+                <p>
+                    An enterprise operating model for immutable event logs, period
+                    freezes, maker-checker approvals, exception diffs and audit-ready
+                    close packs.
+                </p>
+
+                <a href="/blog/audit-trail-period-lock-maker-checker-governance-framework">
+                    Read Complete Guide →
+                </a>
+            </article>
         </div>
 
     </div>
