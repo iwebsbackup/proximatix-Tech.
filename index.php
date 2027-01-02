@@ -93,22 +93,212 @@ require __DIR__ . "/includes/header.php";
   </div>
 </section>
 
+<!-- SERVICES SECTION WITH PREMIUM ENTERPRISE VISUALS -->
 <section class="section light-section">
   <div class="container">
     <div class="section-head">
-      <div><span class="eyebrow">WHAT WE DO</span><h2>From Strategy to <span>Engineering to Scale</span></h2></div>
+      <div>
+        <span class="eyebrow">WHAT WE DO</span>
+        <h2>From Strategy to <span>Engineering to Scale</span></h2>
+      </div>
       <a class="text-link" href="services.php">Explore Services →</a>
     </div>
+
     <div class="card-grid six">
-      <article class="service-card"><b>01</b><h3>Technology Consulting</h3><p>Strategy, architecture and technology advisory.</p><a href="services.php">Learn more →</a></article>
-      <article class="service-card"><b>02</b><h3>Software Engineering</h3><p>Web, mobile and enterprise applications.</p><a href="services.php">Learn more →</a></article>
-      <article class="service-card"><b>03</b><h3>AI & Automation</h3><p>AI-powered applications, agents and intelligent workflows.</p><a href="services.php">Learn more →</a></article>
-      <article class="service-card"><b>04</b><h3>Cloud & Modernization</h3><p>Cloud migration, modernization and DevOps.</p><a href="services.php">Learn more →</a></article>
-      <article class="service-card"><b>05</b><h3>Enterprise Solutions</h3><p>CRM, ERP, HRMS and integrated business platforms.</p><a href="services.php">Learn more →</a></article>
-      <article class="service-card"><b>06</b><h3>Digital Platforms</h3><p>Customer, partner, commerce and industry platforms.</p><a href="services.php">Learn more →</a></article>
+
+      <!-- Card 01: Technology Consulting -->
+      <article class="service-card">
+        <div class="card-top-row">
+          <b>01</b>
+          <span class="card-tag">Strategy</span>
+        </div>
+        <div class="card-media">
+          <img src="/assets/technology-consultings.png" alt="Technology Consulting &amp; Architecture Roadmap" loading="lazy">
+        </div>
+        <h3>Technology Consulting</h3>
+        <p>Strategy, architecture and technology advisory to map out scalable digital transformation roadmaps.</p>
+        <a class="card-learn-more" href="services.php">Learn more →</a>
+      </article>
+
+      <!-- Card 02: Software Engineering -->
+      <article class="service-card">
+        <div class="card-top-row">
+          <b>02</b>
+          <span class="card-tag">Engineering</span>
+        </div>
+        <div class="card-media">
+          <img src="/assets/software-engineerings.png" alt="Custom Software Engineering &amp; Application Development" loading="lazy">
+        </div>
+        <h3>Software Engineering</h3>
+        <p>Full-stack web, mobile and robust enterprise applications built with modern architectural integrity.</p>
+        <a class="card-learn-more" href="services.php">Learn more →</a>
+      </article>
+
+      <!-- Card 03: AI & Automation -->
+      <article class="service-card">
+        <div class="card-top-row">
+          <b>03</b>
+          <span class="card-tag">Applied AI</span>
+        </div>
+        <div class="card-media">
+          <img src="/assets/ai-automations.png" alt="AI, Machine Learning &amp; Intelligent Workflows" loading="lazy">
+        </div>
+        <h3>AI &amp; Automation</h3>
+        <p>AI-powered agentic systems, predictive intelligence, and automated enterprise workflows.</p>
+        <a class="card-learn-more" href="services.php">Learn more →</a>
+      </article>
+
+      <!-- Card 04: Cloud & Modernization -->
+      <article class="service-card">
+        <div class="card-top-row">
+          <b>04</b>
+          <span class="card-tag">Cloud &amp; DevOps</span>
+        </div>
+        <div class="card-media">
+          <img src="/assets/cloud-modernizations.png" alt="Cloud Infrastructure &amp; Application Modernization" loading="lazy">
+        </div>
+        <h3>Cloud &amp; Modernization</h3>
+        <p>Cloud migration, multi-region architecture, Kubernetes, and automated CI/CD pipeline modernization.</p>
+        <a class="card-learn-more" href="services.php">Learn more →</a>
+      </article>
+
+      <!-- Card 05: Enterprise Solutions -->
+      <article class="service-card">
+        <div class="card-top-row">
+          <b>05</b>
+          <span class="card-tag">Core Systems</span>
+        </div>
+        <div class="card-media">
+          <img src="/assets/enterprise-solutions.png" alt="Enterprise ERP, CRM &amp; HRMS Systems" loading="lazy">
+        </div>
+        <h3>Enterprise Solutions</h3>
+        <p>Custom ERP, CRM, HRMS, and interconnected transactional business platforms built for high-scale operations.</p>
+        <a class="card-learn-more" href="services.php">Learn more →</a>
+      </article>
+
+      <!-- Card 06: Digital Platforms -->
+      <article class="service-card">
+        <div class="card-top-row">
+          <b>06</b>
+          <span class="card-tag">Ecosystems</span>
+        </div>
+        <div class="card-media">
+          <img src="/assets/digital-platforms.png" alt="Digital Platforms &amp; Multi-Channel Ecosystems" loading="lazy">
+        </div>
+        <h3>Digital Platforms</h3>
+        <p>Customer, partner, commerce, and unified B2B/B2C digital experience platforms with real-time sync.</p>
+        <a class="card-learn-more" href="services.php">Learn more →</a>
+      </article>
+
     </div>
   </div>
 </section>
+
+<style>
+  /* Card Layout & Media Styling */
+.card-grid.six {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.card-grid.six .service-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid rgba(59, 74, 232, 0.10);
+  border-radius: 16px;
+  padding: 24px;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-grid.six .service-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(79, 70, 229, 0.25);
+  box-shadow: 0 20px 40px rgba(24, 32, 92, 0.08);
+}
+
+.card-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.card-top-row b {
+  font-size: 14px;
+  color: #7c3aed;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.card-tag {
+  font-size: 11px;
+  font-weight: 600;
+  color: #3b82f6;
+  background: rgba(59, 130, 246, 0.08);
+  padding: 3px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+}
+
+.card-media {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  background: #f8fafc;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .card-media img {
+  transform: scale(1.04);
+}
+
+.service-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 10px 0;
+  line-height: 1.35;
+}
+
+.service-card p {
+  font-size: 13.5px;
+  color: #64748b;
+  line-height: 1.55;
+  margin: 0 0 16px 0;
+  flex-grow: 1;
+}
+
+.card-learn-more {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #4f46e5;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: gap 0.2s ease;
+}
+
+.service-card:hover .card-learn-more {
+  color: #2563eb;
+  gap: 8px;
+}
+</style>
 
 <section class="section industries-section">
   <div class="container">
